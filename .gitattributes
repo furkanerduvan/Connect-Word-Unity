@@ -8,3 +8,6 @@
 
 *.png binary
 *.ttf binary
+
+# GitHub language stats: ignore third-party TextMesh Pro files
+Assets/TextMesh?Pro/** linguist-vendored
